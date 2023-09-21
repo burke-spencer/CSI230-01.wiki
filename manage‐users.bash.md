@@ -1,7 +1,6 @@
   GNU nano 7.2                                                                                                                                                                                                       manage-users.bash                                                                                                                                                                                                                
 #!/bin/bash
 
-# Storyline: Script to add and delete VPN peers
 
 while getopts 'hdau:c' OPTION ; do
 
